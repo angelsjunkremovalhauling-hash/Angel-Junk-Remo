@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Angel’s Junk Removal & Hauling | Fast, Friendly, Affordable</title>
+  <meta name="description" content="Angel’s Junk Removal & Hauling – Same‑day junk pickup, appliance removal, furniture haul‑away, and cleanouts. Call or text for a free quote.">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1220;      /* dark blue slate */
+      --card:#0f1a30;    /* card surface */
+      --ink:#eaf2ff;     /* main text */
+      --muted:#a8b3cf;   /* secondary text */
+      --brand:#57b7ff;   /* brand accent */
+      --accent:#6ee7b7;  /* secondary accent */
+      --danger:#ff6b6b;
+      --radius:22px;
+      --shadow:0 10px 30px rgba(0,0,0,.45);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;box-shadow:var(--shadow)}
+    .logo svg{width:32px;height:32px;fill:#0a1526}
+    .title{line-height:1}
+    .title h1{font-size:22px;margin:0;font-weight:800}
+    .title p{margin:3px 0 0;color:var(--muted);font-size:13px}
+    .cta-row{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:#10213f;transition:transform .06s ease,background .2s ease}
+    .btn:hover{transform:translateY(-1px);background:#122a52}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),#349dff);color:#061020}
+    .btn.primary:hover{filter:saturate(1.1)}
+    .btn .sub{opacity:.8;font-weight:600}
+    .hero{margin:28px 0 12px;padding:36px;border-radius:var(--radius);background:radial-gradient(1200px 600px at 80% -20%,rgba(87,183,255,.18),transparent 60%),radial-gradient(800px 500px at -10% 10%,rgba(110,231,183,.18),transparent 60%),var(--card);box-shadow:var(--shadow)}
+    .hero h2{font-size:42px;line-height:1.05;margin:0 0 14px}
+    .hero p{color:var(--muted);font-size:18px;margin:0 0 22px}
+    .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .badge{font-size:12px;color:#061020;background:linear-gradient(135deg,var(--accent),#38cfa0);padding:6px 10px;border-radius:999px;font-weight:700}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+    .card{grid-column:span 12;background:var(--card);border:1px solid rgba(255,255,255,.06);padding:22px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .card h3{margin:0 0 10px;font-size:22px}
+    .list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .chip{background:#0d1a2f;border:1px dashed rgba(255,255,255,.12);padding:10px 12px;border-radius:12px;color:var(--ink)}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .price{background:#0b1730;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px}
+    .price h4{margin:0;font-size:18px}
+    .price .num{font-size:28px;font-weight:800}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(87,183,255,.12);color:var(--brand);font-weight:700;font-size:12px}
+    .areas{display:flex;flex-wrap:wrap;gap:8px}
+    .area{padding:8px 10px;border-radius:10px;background:#0d1f3a;border:1px solid rgba(255,255,255,.08)}
+    .contact{display:grid;grid-template-columns:1.3fr .7fr;gap:16px}
+    .field{display:flex;flex-direction:column;gap:6px}
+    label{font-size:13px;color:var(--muted)}
+    input,textarea,select{background:#0c1830;color:var(--ink);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 13px;font:inherit}
+    textarea{min-height:120px;resize:vertical}
+    footer{margin:24px 0 10px;display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px}
+    .map{border:0;width:100%;height:320px;border-radius:16px}
+    .sr-only{position:absolute;left:-9999px}
+    @media (max-width:900px){
+      .hero h2{font-size:34px}
+      .pricing{grid-template-columns:1fr}
+      .list{grid-template-columns:1fr}
+      .contact{grid-template-columns:1fr}
+    }
+  </style>
+  <!-- LocalBusiness JSON-LD (update address if needed) -->
+  <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@type":"LocalBusiness",
+      "name":"Angel’s Junk Removal & Hauling",
+      "image":"/logo.png",
+      "telephone":"+13464382233",
+      "email":"angelsjunkremovalhauling@gmail.com",
+      "url":"https://",
+      "priceRange":"$$",
+      "address":{
+        "@type":"PostalAddress",
+        "addressLocality":"Houston",
+        "addressRegion":"TX",
+        "addressCountry":"US"
+      },
+      "areaServed":["Houston","Katy","Sugar Land","Pasadena","Pearland","Cypress"],
+      "openingHours":"Mo-Su 07:00-20:00",
+      "sameAs":[]
+    }
+  </script>
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header>
+      <div class="brand" aria-label="Angel’s Junk Removal & Hauling">
+        <div class="logo" aria-hidden="true">
+          <!-- Simple truck icon (replace with your actual logo.png if you have one) -->
+          <svg viewBox="0 0 24 24" role="img" aria-label="Truck icon"><path d="M3 7h10v6h1.5c.3 0 .6.1.8.4l1.4 1.6H21v3h-1.1a2.9 2.9 0 0 1-5.7 0H9.8a2.9 2.9 0 0 1-5.7 0H3v-3h1V7zm12 2h2.7c.3 0 .6.1.8.4l1.5 1.6c.3.3.5.7.5 1.1V13h-3l-2.5-3V9zM7.5 18.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm9 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>
+        </div>
+        <div class="title">
+          <h1>Angel’s Junk Removal & Hauling</h1>
+          <p>Fast • Friendly • Affordable</p>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" href="tel:+13464382233" aria-label="Call Angel’s Junk Removal & Hauling"><strong>Call</strong> <span class="sub">+1 (346) 438‑2233</span></a>
+        <a class="btn" href="sms:+13464382233?&body=Hi%20Angel!%20I%27d%20like%20a%20junk%20removal%20quote." aria-label="Text for a quote">Text for Quote</a>
+        <a class="btn" href="mailto:angelsjunkremovalhauling@gmail.com?subject=Free%20Quote%20Request&body=Hi%20Angel%2C%20please%20quote%20me%20for%3A" aria-label="Email us">Email</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Intro">
+        <h2>Same‑Day Junk Removal in Houston, TX</h2>
+        <p>From single‑item pickups to full property cleanouts, we haul it all: furniture, appliances, construction debris, yard waste, and more. Transparent pricing. No hidden fees.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#quote">Get a Free Quote</a>
+          <a class="btn" href="#services">See Services</a>
+        </div>
+        <div class="badges" aria-label="Highlights">
+          <span class="badge">Licensed & Insured</span>
+          <span class="badge">Curbside Discounts</span>
+          <span class="badge">Cash • Card • Zelle</span>
+        </div>
+      </section>
+
+      <section class="grid" id="services" aria-label="Services & Why Choose Us" style="margin-top:8px">
+        <div class="card" style="grid-column:span 7">
+          <h3>What We Take</h3>
+          <div class="list">
+            <div class="chip">Couches & Mattresses</div>
+            <div class="chip">Refrigerators & Appliances</div>
+            <div class="chip">TVs & Electronics</div>
+            <div class="chip">Hot Tubs (cut‑up)</div>
+            <div class="chip">Yard Waste & Storm Debris</div>
+            <div class="chip">Garage, Attic, Storage Cleanouts</div>
+            <div class="chip">Construction & Renovation Debris</div>
+            <div class="chip">Sheds & Playsets (tear‑down)</div>
+          </div>
+        </div>
+        <div class="card" style="grid-column:span 5">
+          <h3>Why Choose Angel’s</h3>
+          <ul>
+            <li>Local family‑owned small business.</li>
+            <li>Up‑front, volume‑based pricing. No surprises.</li>
+            <li>Fast scheduling — same or next day.</li>
+            <li>Eco‑friendly: donate & recycle when possible.</li>
+            <li>Respectful crew. We sweep up when we’re done.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card" aria-label="Pricing">
+        <div class="pill">Simple Pricing</div>
+        <h3 style="margin-top:10px">Pay for the Space You Use</h3>
+        <p class="muted">Final price depends on load size, weight, and access. Text a photo for the fastest estimate.</p>
+        <div class="pricing" style="margin-top:10px">
+          <div class="price">
+            <h4>Minimum Pickup</h4>
+            <div class="num">$89–$129</div>
+            <p class="muted">Single items like a chair, small TV, boxes, or a nightstand.</p>
+          </div>
+          <div class="price">
+            <h4>½ Truck Load</h4>
+            <div class="num">$250–$350</div>
+            <p class="muted">Apartments, garage corners, mixed junk.</p>
+          </div>
+          <div class="price">
+            <h4>Full Truck Load</h4>
+            <div class="num">$450–$650</div>
+            <p class="muted">Whole‑home cleanouts, construction debris, bulky items.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-label="Service Area">
+        <h3>Service Area</h3>
+        <div class="areas">
+          <span class="area">Houston</span>
+          <span class="area">Katy</span>
+          <span class="area">Sugar Land</span>
+          <span class="area">Pearland</span>
+          <span class="area">Pasadena</span>
+          <span class="area">Cypress</span>
+          <span class="area">Spring</span>
+          <span class="area">Missouri City</span>
+        </div>
+        <div style="margin-top:14px">
+          <!-- Replace src with your Google Maps share link if you want a live map -->
+          <iframe class="map" title="Map of service area" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-95.909%2C29.45%2C-95.01%2C30.17&layer=mapnik"></iframe>
+        </div>
+      </section>
+
+      <section class="card contact" id="quote" aria-label="Contact / Quote Form">
+        <div>
+          <h3>Get a Free Quote</h3>
+          <p class="muted">Call or text <a href="tel:+13464382233">+1 (346) 438‑2233</a>, email <a href="mailto:angelsjunkremovalhauling@gmail.com">angelsjunkremovalhauling@gmail.com</a>, or use the form. Include photos for the fastest estimate.</p>
+          <form id="quoteForm" action="mailto:angelsjunkremovalhauling@gmail.com" method="post" enctype="text/plain">
+            <div class="field">
+              <label for="name">Your Name</label>
+              <input id="name" name="Name" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="Phone" inputmode="tel" placeholder="(###) ###‑####" />
+            </div>
+            <div class="field">
+              <label for="city">City</label>
+              <input id="city" name="City" placeholder="e.g., Houston" />
+            </div>
+            <div class="field">
+              <label for="service">Service Needed</label>
+              <select id="service" name="Service">
+                <option>Single Item Pickup</option>
+                <option>Garage / Storage Cleanout</option>
+                <option>Appliance / Furniture Removal</option>
+                <option>Construction Debris</option>
+                <option>Yard Waste</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="details">Details</label>
+              <textarea id="details" name="Details" placeholder="What are we picking up? How many items? Stairs? Gate code?"></textarea>
+            </div>
+            <div class="cta-row">
+              <button class="btn primary" type="submit">Send Request</button>
+              <a class="btn" id="textBtn" href="sms:+13464382233?&body=Hi%20Angel!%20Here%20are%20my%20junk%20removal%20details:" role="button">Text These Details</a>
+            </div>
+          </form>
+        </div>
+        <aside>
+          <div class="pill">Hours</div>
+          <p style="margin-top:10px">Mon–Sun: 7:00 AM – 8:00 PM</p>
+          <div class="pill" style="margin-top:14px">Payment</div>
+          <p style="margin-top:10px">Cash • Card • Zelle • Cash App • Apple Pay</p>
+          <div class="pill" style="margin-top:14px">License & Insurance</div>
+          <p style="margin-top:10px">Proof available upon request.</p>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Angel’s Junk Removal & Hauling. All rights reserved.</div>
+      <div>
+        <a href="tel:+13464382233">Call</a> ·
+        <a href="mailto:angelsjunkremovalhauling@gmail.com">Email</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Build SMS text payload from form fields for convenience
+    const form = document.getElementById('quoteForm');
+    const textBtn = document.getElementById('textBtn');
+    form.addEventListener('input', () => {
+      const fields = new FormData(form);
+      const lines = [];
+      for (const [k,v] of fields.entries()) if (v) lines.push(`${k}: ${v}`);
+      const msg = encodeURIComponent('Hi Angel! Here are my junk removal details:\n' + lines.join('\n'));
+      textBtn.href = `sms:+13464382233?&body=${msg}`;
+    });
+
+    // Optional: smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth'}); }
+      });
+    });
+  </script>
+
+  <!--
+  HOW TO USE / EDIT
+  1) Replace the inline SVG logo with your logo file: save your logo as logo.png and replace the <div class="logo"> contents with <img src="logo.png" alt="Angel’s Junk Removal & Hauling logo" width="54" height="54">.
+  2) If you’re not in Houston, update city names in the Service Area and JSON‑LD above.
+  3) To publish fast: upload this single file (index.html) to Netlify (drag‑and‑drop) or GitHub Pages.
+  4) To make a "Call" button on mobile, the tel: link already works.
+  -->
+</body>
+</html>
